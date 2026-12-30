@@ -1,0 +1,52 @@
+Package: com.beyoip.install0us
+Version: 2.5.2.the.end
+Architecture: iphoneos-arm
+Maintainer: Ajeje <repo@beyouriphone.com>
+Filename: debs/install0us.app_2.5.2.the.end.deb
+Size: 686802
+MD5sum: 40d49ef6ee09e4abd796ac58530f783c
+SHA1: 4d2f6b1d2538ca5596fc7c3a05c341b289c36cde
+SHA256: 93cab002d15ee71f1063bfc71bd7f6f28730bbea51aacb4d52d92bf2e540239f
+Section: BeYoIP Apps
+Description: THE App to download/install your IPA!!
+Author: puy0
+Depiction: https://ifreedom.vercel.app/repo/default_depiction
+Name: install0us
+Sponsor: iFreedom's old debs <https://ifreedom.vercel.app/repo/oldebs>
+
+Package: com.hackulo.us.installous
+Version: 5.0.3-1
+Architecture: iphoneos-arm
+Maintainer: Dissident <apps@hackulo.us>
+Pre-Depends: firmware (>= 4.0)
+Depends: us.hackulo.resources, appsync, com.hackulo.us.sourcegui, com.chpwn.weeloader (>= 1.1) | firmware (<< 5.0)
+Filename: debs/installous-5.0.3-1.deb
+Size: 5326030
+MD5sum: 42e48c376dcedbefd0c5bc6876310e45
+SHA1: 14cc8f1ffb1e625bb57020f764f4e518b6d709f5
+SHA256: 4baf768abe97799850d5e5ffb53e9cd052ea5d413d7441f0cd57b4b1ae4dcf32
+Section: Hackulo.us
+Priority: standard
+Description: Installous is the perfect app to install your IPAs
+Author: docmorelli <apps@hackulo.us>
+Depiction: https://ifreedom.vercel.app/repo/default_depiction
+Name: Installous 5
+Sponsor: iFreedom's old debs <https://ifreedom.vercel.app/repo/oldebs>
+
+Package: com.hackulo.us.sourcegui
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: Genius Blog <admin@hackulo.us
+Filename: debs/com.hackulo.us.sourcegui_1.2_iphoneos-arm.deb
+Size: 8518
+MD5sum: c60b66d9fc23710ddb5a149a535951fd
+SHA1: 66c7a0233dcdae976c169b483e790a7e92bb1de3
+SHA256: ab54749833ed2e9c16754a3fdf692e94004b3495ab7a08d11c2085e6e21130fb
+Section: Hackulo.us
+Priority: standard
+Description: Hackulo.us Source GUI adds the source icons
+Author: Genius Blog <admin@hackulo.us>
+Depiction: https://ifreedom.vercel.app/repo/default_depiction
+Name: Source GUI
+Sponsor: iFreedom's old debs <https://ifreedom.vercel.app/repo/oldebs>
+
